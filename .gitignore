@@ -59,13 +59,6 @@ Thumbs.db
 .env
 .env.*
 
-# Large data and prepared/original datasets (uncomment specific files to track)
-/data/
-/data/**
-/prepared_data/
-/prepared_data/**
-/original_data/
-/original_data/**
 
 # Geospatial and binary GIS files (if you keep source geodata out of repo)
 *.shp

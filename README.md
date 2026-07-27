@@ -44,3 +44,4 @@ conda install -c conda-forge geopandas folium
 pip install dash dash-bootstrap-components plotly pandas numpy
 ```
 
+![alt text](image.png)
